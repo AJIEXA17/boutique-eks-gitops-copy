@@ -1,0 +1,5 @@
+# Env overlay — dev / paymentservice
+# REPLACE repository account + digest after Topic 09 bootstrap (Steps 9.2–9.3)
+image:
+  repository: "868480224481.dkr.ecr.eu-central-1.amazonaws.com/boutique-eks-gitops/paymentservice"
+  digest: "sha256:eb2931bb3d32f6d863e082b46aa143d6dbda8d874f465e29bf5a406d0ac563b3"
